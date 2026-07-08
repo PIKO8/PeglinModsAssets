@@ -1,0 +1,119 @@
+.profiles-root {
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.profiles-panel {
+    width: 80%;
+    max-width: 800px;
+    max-height: 80%;          /* ограничение по высоте – 80% экрана */
+    background-color: rgba(30, 30, 30, 0.85);
+    border-radius: 20px;
+    padding: 24px;
+    flex-direction: column;
+}
+
+.panel-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profiles-title {
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: #eeeeee;
+    -unity-text-align: middle-left;
+}
+
+.close-button {
+    background-color: transparent;
+    border-width: 0;
+    font-size: 28px;
+    color: #aaaaaa;
+    min-width: 40px;
+    min-height: 40px;
+    -unity-text-align: middle-center;
+}
+
+.close-button:hover {
+    color: #ffffff;
+}
+
+.close-button:active {
+    color: #ffcc00;
+}
+
+.profiles-list {
+    flex-grow: 1;
+    max-height: 100%;         /* занимает всё доступное место внутри панели */
+}
+
+.profile-item {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(50, 50, 50, 0.9);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+}
+
+.profile-item:hover {
+    background-color: rgba(70, 70, 70, 0.9);
+}
+
+.profile-name {
+    flex-grow: 1;
+    font-size: 18px;
+    color: #dddddd;
+    -unity-text-align: middle-left;
+}
+
+.profile-actions {
+    flex-direction: row;
+}
+
+.icon-button {
+    background-color: transparent;
+    border-width: 0;
+    font-size: 22px;
+    color: #aaaaaa;
+    min-width: 36px;
+    min-height: 36px;
+    -unity-text-align: middle-center;
+    margin-left: 4px;
+}
+
+.icon-button:hover {
+    color: #ffffff;
+}
+
+.icon-button:active {
+    color: #ffcc00;
+}
+
+.add-profile-item {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(50, 50, 50, 0.9);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    border-width: 2px;
+    border-color: #666666;
+}
+
+.add-profile-item:hover {
+    background-color: rgba(70, 70, 70, 0.9);
+    border-color: #888888;
+}
+
+.add-profile-label {
+    font-size: 18px;
+    color: #cccccc;
+    -unity-text-align: middle-center;
+}

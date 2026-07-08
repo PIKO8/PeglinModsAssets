@@ -1,0 +1,29 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" 
+         xmlns:uie="UnityEditor.UIElements" 
+         xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         engine="UnityEngine.UIElements" 
+         editor="UnityEditor.UIElements" 
+         noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" 
+         editor-extension-mode="False">
+
+    <ui:VisualElement name="Root" class="root">
+        <!-- Контейнер главного меню (видим по умолчанию) -->
+        <ui:VisualElement name="MainMenuContainer" style="flex-grow: 1;">
+            <ui:Label name="Title" class="title" text="Peglin&#10;Profiles"/>
+            <ui:VisualElement name="MenuContainer" class="menu-container">
+                <ui:Button name="ContinueButton" class="text-button" text="Continue ({lastProfile})" visible="false"/>
+                <ui:Button name="ProfilesButton" class="text-button" text="Profiles"/>
+                <ui:Button name="ModsButton" class="text-button" text="Mods"/>
+                <ui:Button name="SettingsButton" class="text-button" text="Settings"/>
+                <ui:Button name="ExitButton" class="text-button" text="Exit"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="BottomBar" class="bottom-bar">
+                <ui:Label name="ModVersion" class="corner-text" text="Profile Mod Version Unknown"/>
+                <ui:Label name="GameVersion" class="corner-text" text="Game Version Unknown"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Контейнер для страниц (изначально скрыт) -->
+        <ui:VisualElement name="PagesContainer" style="flex-grow: 1; display: none;" />
+    </ui:VisualElement>
+</ui:UXML>

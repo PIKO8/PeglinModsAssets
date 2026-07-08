@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="ProfilesRoot" class="profiles-root">
+        <!-- Панель профилей (полупрозрачная) -->
+        <ui:VisualElement name="ProfilesPanel" class="profiles-panel">
+            <!-- Заголовок и крестик -->
+            <ui:VisualElement name="PanelHeader" class="panel-header">
+                <ui:Label name="ProfilesTitle" class="profiles-title" text="Select Profile"/>
+                <ui:Button name="CloseButton" class="close-button" text="✕"/>
+            </ui:VisualElement>
+            <!-- Список профилей -->
+            <ui:ScrollView name="ProfilesList" class="profiles-list" mode="Vertical" />
+            <!-- Кнопка добавления профиля будет в списке, отдельным элементом, поэтому отдельно её не добавляем -->
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

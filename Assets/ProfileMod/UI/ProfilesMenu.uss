@@ -1,0 +1,68 @@
+.root {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+
+/* === Заголовок === */
+.title {
+    align-self: center;
+    margin-top: 32px;
+    -unity-text-align: middle-center;
+    font-size: 40px;
+    -unity-font-style: bold;
+    color: #EEEEEE;
+}
+
+/* === Контейнер кнопок === */
+.menu-container {
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    margin-top: 55px;
+}
+
+/* === Кнопки (текстовые) === */
+.text-button {
+    background-color: transparent;
+    border-width: 0;
+    
+    color: #aaaaaa;
+    font-size: 19px;
+    -unity-text-align: middle-center;
+    
+    padding: 2px;
+    min-height: 0;
+    
+    background-image: none;
+}
+
+.text-button:hover {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+.text-button:active {
+    background-color: transparent;
+    color: #ffcc00;
+}
+
+/* === Нижний бар === */
+.bottom-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 1px 1px;
+    margin-top: auto;
+}
+
+.corner-text {
+    color: #cccccc;
+    font-size: 11px;
+    margin: 0 2px;
+}
+
+/* === Утилитарные === */
+.hidden {
+    display: none
+}
