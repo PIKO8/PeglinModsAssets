@@ -35,9 +35,16 @@ namespace Editor
         Object.DestroyImmediate(tag.gameObject);
       }
       var componentsToCleanup = Object.FindObjectsOfType<EditorOnlyBehaviour>();
-      foreach (var tag in componentsToCleanup) 
+      foreach (var tag in componentsToCleanup)
       {
         // Удаляем весь компонент, на который висит метка
+        if (tag.objects != null && tag.objects.Length > 0)
+        {
+          foreach (var tagObject in tag.objects)
+          {
+            Object.DestroyImmediate(tagObject);
+          }
+        }
         Object.DestroyImmediate(tag);
       }
     }

@@ -2,9 +2,10 @@ using UnityEngine;
 using UnityEngine.UI;
 using System.Text;
 using System.Collections.Generic;
+using ProfileMod.Scripts;
 using TMPro;
 
-public class UIHierarchyDumper : MonoBehaviour
+public class UIHierarchyDumper : EditorOnlyBehaviour
 {
     public Canvas targetCanvas;
 
